@@ -86,16 +86,13 @@
         reg = <0>;
     };
 
-    analog_stick_right_listener: analog_stick_right_listener {
-        compatible = "zmk,analog-stick-listener";
-        device = <&analog_stick_right_split>;
+    analog_stick_split_bus {
+        #address-cells = <1>;
+        #size-cells = <0>;
 
-        layer0 {
-            layers = <0>;
-            mode = <ANALOG_STICK_MODE_MOUSE>;
-
-            mouse-min-speed = <1>;
-            mouse-max-speed = <20>;
+        analog_stick_right_split: analog_stick_right_split@0 {
+            compatible = "zmk,analog-stick-split";
+            reg = <0>;
         };
     };
 };

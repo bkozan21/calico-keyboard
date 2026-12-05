@@ -72,9 +72,14 @@
         wait-period-active = <8>;
     };
 
-    analog_stick_right_split: analog_stick_right_split {
-        compatible = "zmk,analog-stick-split";
-        device = <&analog_stick_right>;
-        reg = <0>;
+    analog_stick_split_bus {
+        #address-cells = <1>;
+        #size-cells = <0>;
+
+        analog_stick_right_split: analog_stick_right_split@0 {
+            compatible = "zmk,analog-stick-split";
+            device = <&analog_stick_right>;
+            reg = <0>;
+        };
     };
 };
