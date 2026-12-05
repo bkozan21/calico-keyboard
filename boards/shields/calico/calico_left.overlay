@@ -81,10 +81,6 @@
 
 
 / {
-    analog_stick_right_split: analog_stick_right_split {
-        compatible = "zmk,analog-stick-split";
-        reg = <0>;
-    };
 
     analog_stick_split_bus {
         #address-cells = <1>;
